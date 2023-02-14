@@ -9,6 +9,6 @@ The Xyna Access Control is part of the [Xyna Modeller](https://github.com/GIP-Sm
 
 ### Further Information
 * [Xyna Access Control](https://github.com/GIP-SmartMercial/xyna/wiki/Xyna-Access-Control)
-* [Right](https://github.com/GIP-SmartMercial/xyna/wiki/Right)
+* [Rights](https://github.com/GIP-SmartMercial/xyna/wiki/Right)
 * [Authentication & Authorization](https://github.com/GIP-SmartMercial/xyna/wiki/Authentication-%26-Authorization)
 * [Xyna Modeller](https://github.com/GIP-SmartMercial/xyna/wiki/Xyna-Modeller)
